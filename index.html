@@ -42,7 +42,7 @@
 <h1>Privacy Policy</h1>
 <p class="meta">
   Application: <strong>ES Pro</strong> · Effective date: July 8, 2026 ·
-  Last updated: September 19, 2026
+  Last updated: October 12, 2026
 </p>
 
 <p>
@@ -168,7 +168,10 @@
   completed this setup, their account has no access to client, appointment, or
   colleague information. Administrators should create an account at the point of
   handing the credentials over, and employees should sign in and choose their own
-  password promptly.
+  password promptly. An administrator can also reset an employee’s password:
+  the employee is signed out on every device, the App issues a new temporary
+  password for the administrator to give them, and at their next sign-in they
+  must choose their own password before doing anything else.
 </p>
 <p>
   <strong>Information about other people.</strong> If you enter an emergency
@@ -237,6 +240,11 @@
     uses Apple App Attest and Firebase App Check to verify that requests come
     from a genuine, untampered copy of the App. This process uses a
     device-generated attestation and does not identify you personally.</li>
+  <li><strong>Feature settings.</strong> The App uses Firebase Remote Config to
+    check whether a feature has been temporarily paused and whether your version
+    of the App is still supported. This check uses an app-instance identifier
+    and the App’s version; it does not include your account or anything you
+    have entered into the App.</li>
   <li><strong>Address lookups.</strong> When you type an address, the partial
     text is sent, through our secure backend, to Google Maps Platform (Places
     API) to return address suggestions.</li>
@@ -244,7 +252,8 @@
     App registers a device push token (provided by Apple Push Notification
     service through Firebase Cloud Messaging) so we can send you job-related
     notifications — such as a new or changed appointment, an upcoming-job
-    reminder, a daily summary, or a “job finished?” prompt. The token is a
+    reminder, a daily summary, a “job finished?” prompt, or, for administrators
+    who turn it on, a month-end reminder of jobs still open. The token is a
     device identifier used to deliver messages to your device; it is not used to
     track you and can be revoked at any time by turning off notifications for
     the App in your device Settings.</li>
@@ -388,8 +397,9 @@
       <td>Google (Firebase &amp; Google Cloud)</td>
       <td>Authentication, database (Cloud Firestore), file storage (Cloud
         Storage), crash reporting (Crashlytics), usage analytics (Google
-        Analytics for Firebase), app-integrity checks (App Check), and
-        push-notification delivery (Cloud Messaging).</td>
+        Analytics for Firebase), app-integrity checks (App Check), remote
+        feature settings (Remote Config), and push-notification delivery (Cloud
+        Messaging).</td>
       <td><a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></td>
     </tr>
     <tr>
@@ -598,7 +608,7 @@
 
 <footer>
   © 2026 Plombier Eau Secours. ES Pro Privacy Policy — last updated
-  September 19, 2026.
+  October 12, 2026.
 </footer>
 
 </body>
